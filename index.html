@@ -358,7 +358,6 @@ function renderHours(){
   setT($('st2'),isOpen?'Cierra a las '+fmt(to):'Abre a las '+fmt(from)+(hh>=to?' de mañana':''));
   [...$('hrs').children].forEach((r,k)=>r.classList.toggle('today',k===(wd%6?0:1)));
 }
-document.querySelectorAll('.big .item').forEach((el,i)=>{const im=new Image();im.onload=()=>{const a=el.querySelector('.art');if(!a)return;im.alt='';im.style.cssText='width:160px;height:130px;object-fit:cover;align-self:flex-end;border:3px solid #1d1c1a';a.replaceWith(im)};im.src='fotos/'+['boneless','hamburguesa'][i]+'.jpg'});
 renderHours();setInterval(renderHours,60000);
 
 /* aparición al hacer scroll */
